@@ -1,0 +1,17 @@
+{
+  "appId": "com.example.amalbilling",
+  "appName": "Amal Billing",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "android": {
+    "assets": {
+      "icon": "resources/android/icon"
+    }
+  },
+  "plugins": {
+    "Filesystem": {
+      "androidRequestPermissions": true,
+      "permissions": ["publicStorage"]
+    }
+  }
+}
